@@ -4,7 +4,7 @@
 _Type: String_<br />
 The `"playlistTitle"` key contains the name of the playlist. This key is **required** and will be used to display the title of the playlist ingame as well as draw a cover image if one doesn't exist.
 ## Example
-``"playlistTitle":"Tech Maps"`
+`"playlistTitle":"Tech Maps"`
 # Author
 _Type: String_<br />
 The `"playlistAuthor"` key contains the name of the author of the playlist. 
