@@ -1,4 +1,4 @@
-_Affects: Playlists, PlaylistSongs_<br />
+_Affects: [Playlists](https://github.com/rithik-b/PlaylistManager/wiki/Playlist), [PlaylistSongs](https://github.com/rithik-b/PlaylistManager/wiki/PlaylistSong)_<br />
 _Type: Dictionary_<br />
 _Parent Key: None_<br />
 ***
