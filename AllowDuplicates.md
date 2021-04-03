@@ -1,4 +1,4 @@
-_Affects: Playlists_<br />
+_Affects: [Playlists](https://github.com/rithik-b/PlaylistManager/wiki/Playlist)_<br />
 _Type: Boolean_<br />
 _Parent Key: CustomData_<br />
 ***
