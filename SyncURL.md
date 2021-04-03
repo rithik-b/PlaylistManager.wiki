@@ -1,5 +1,5 @@
-_Affects: Playlists<br />
-_Type: String<br />
+_Affects: Playlists_<br />
+_Type: String_<br />
 _Parent Key: CustomData_<br />
 ***
 The `"syncURL"` key contains a **static** URL of the playlist. This is useful for websites that host playlists that change and update, so players can get the latest version of the playlist by clicking on the sync button ingame.
