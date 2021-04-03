@@ -7,5 +7,5 @@ The `"customData"` key contains a dictionary of all CustomData. This can be anyt
 ## Example
 `  "customData": {
     "AllowDuplicates": false,
-    "syncURL": "https://hitbloq.com/static/hashlists/mystrik_ethnic_tech.bplist"
+    "syncURL": "http://somewebsite.com/playlist.bplist"
   }`
