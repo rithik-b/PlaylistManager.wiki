@@ -6,4 +6,5 @@ The `"syncURL"` key contains a **static** URL of the playlist. This is useful fo
 ***
 ## Example
 ```"syncURL": "http://somewebsite.com/playlist.bplist"```
+
 ![Playlist Sync](https://github.com/rithik-b/PlaylistManager/blob/master/img/sync.gif?raw=true)
